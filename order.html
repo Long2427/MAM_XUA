@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đặt món online | Mâm Xưa</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="order">
+  <div id="hdr" class="site-header"></div>
+
+  <main>
+    <section class="pg">
+      <div class="wrap">
+        <h1>Đặt món online</h1>
+        <p>Chọn món, nhập địa chỉ và gửi đơn. Nhà hàng sẽ gọi xác nhận.</p>
+      </div>
+    </section>
+
+    <section class="wrap sec">
+      <div class="lay">
+        <div class="panel">
+          <h2>Chọn món</h2>
+          <div id="picker"></div>
+        </div>
+
+        <aside class="sum">
+          <h3>Giỏ hàng</h3>
+          <div id="cartBox"></div>
+
+          <form id="orderForm" class="fld" novalidate style="margin-top:16px;display:grid;gap:10px">
+            <h3 style="color:var(--gold2)">Thông tin giao hàng</h3>
+            <input name="name" placeholder="Họ và tên" aria-label="Họ và tên">
+            <input name="phone" type="tel" placeholder="Số điện thoại" aria-label="Số điện thoại">
+            <input name="address" placeholder="Địa chỉ giao hàng" aria-label="Địa chỉ">
+            <textarea name="note" rows="2" placeholder="Ghi chú cho nhà hàng" aria-label="Ghi chú"></textarea>
+            <select name="pay" aria-label="Thanh toán">
+              <option>Tiền mặt khi nhận hàng</option>
+              <option>Chuyển khoản</option>
+            </select>
+            <button class="btn" style="background:var(--gold2);color:var(--navy);border-color:var(--gold2)">
+              Gửi đơn đặt món
+            </button>
+          </form>
+        </aside>
+      </div>
+
+      <div id="orderOut" style="margin-top:24px"></div>
+    </section>
+  </main>
+
+  <div id="ftr"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

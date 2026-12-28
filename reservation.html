@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đặt bàn | Mâm Xưa</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="reservation">
+  <div id="hdr" class="site-header"></div>
+
+  <main>
+    <section class="pg">
+      <div class="wrap">
+        <h1>Đặt bàn</h1>
+        <p>Chọn ngày, giờ và số khách. Bạn cần đăng nhập để hoàn tất.</p>
+      </div>
+    </section>
+
+    <section class="wrap sec">
+      <div class="lay">
+        <form id="resvForm" class="panel form2" novalidate>
+          <div class="fld">
+            <label for="name">Họ và tên</label>
+            <input id="name" name="name" type="text">
+          </div>
+          <div class="fld">
+            <label for="phone">Số điện thoại</label>
+            <input id="phone" name="phone" type="tel">
+          </div>
+          <div class="fld">
+            <label for="date">Ngày</label>
+            <input id="date" name="date" type="date">
+          </div>
+          <div class="fld">
+            <label for="time">Giờ</label>
+            <select id="time" name="time"></select>
+          </div>
+          <div class="fld">
+            <label for="guests">Số khách</label>
+            <select id="guests" name="guests">
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+              <option>6</option>
+              <option>7</option>
+              <option>8</option>
+              <option>9</option>
+              <option>10</option>
+              <option>11</option>
+              <option>12</option>
+              <option>13</option>
+              <option>14</option>
+              <option>15</option>
+              <option>16</option>
+              <option>17</option>
+              <option>18</option>
+              <option>19</option>
+              <option>20</option>
+              <option>21</option>
+              <option>22</option>
+              <option>23</option>
+              <option>24</option>
+              <option>25</option>
+              <option>26</option>
+              <option>27</option>
+              <option>28</option>
+              <option>29</option>
+              <option>30</option>
+            </select>
+          </div>
+          <div class="fld">
+            <label for="area">Khu vực</label>
+            <select id="area" name="area">
+              <option>Sảnh chung</option>
+              <option>Sân vườn</option>
+              <option>Phòng VIP</option>
+            </select>
+          </div>
+          <div class="fld full">
+            <label for="note">Ghi chú</label>
+            <textarea id="note" name="note" rows="3" placeholder="Dịp sinh nhật, ghế trẻ em, dị ứng thực phẩm..."></textarea>
+          </div>
+          <div class="full">
+            <button class="btn">Xác nhận đặt bàn</button>
+          </div>
+        </form>
+
+        <aside class="sum" id="resvSum"></aside>
+      </div>
+
+      <div id="resvOut" style="margin-top:24px"></div>
+    </section>
+  </main>
+
+  <div id="ftr"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

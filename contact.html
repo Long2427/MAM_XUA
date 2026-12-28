@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Liên hệ | Mâm Xưa</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Noto+Serif+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <div id="hdr" class="site-header"></div>
+
+  <main>
+    <section class="pg">
+      <div class="wrap">
+        <h1>Liên hệ &amp; chỉ đường</h1>
+        <p>Gọi điện, xem bản đồ hoặc gửi yêu cầu tư vấn tiệc.</p>
+      </div>
+    </section>
+
+    <section class="wrap sec lay">
+      <div>
+        <iframe
+          class="map"
+          title="Bản đồ nhà hàng"
+          loading="lazy"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=105.846%2C21.024%2C105.862%2C21.033&layer=mapnik&marker=21.0285%2C105.8542">
+        </iframe>
+        <div class="cta">
+          <button class="btn" data-map>Chỉ đường bằng Google Maps</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>Thông tin</h3>
+        <p><b>Địa chỉ:</b> <span id="addr"></span></p>
+        <p><b>Giờ mở cửa:</b> <span id="hrs"></span></p>
+        <p><b>Hotline:</b> <a id="tel" href="#"></a></p>
+      </div>
+    </section>
+
+    <section class="wrap sec" id="tiec">
+      <h2>Tư vấn tiệc &amp; sự kiện</h2>
+      <form id="evForm" class="panel form2" novalidate>
+        <div class="fld">
+          <label for="name">Họ và tên</label>
+          <input id="name" name="name" type="text">
+        </div>
+        <div class="fld">
+          <label for="phone">Số điện thoại</label>
+          <input id="phone" name="phone" type="tel">
+        </div>
+        <div class="fld">
+          <label for="type">Loại tiệc</label>
+          <select id="type" name="type">
+            <option>Sinh nhật</option>
+            <option>Gia đình</option>
+            <option>Liên hoan công ty</option>
+            <option>Tiệc cưới/đính hôn</option>
+            <option>Khác</option>
+          </select>
+        </div>
+        <div class="fld">
+          <label for="guests">Số khách dự kiến</label>
+          <input id="guests" name="guests" type="number" min="2" max="300" value="20">
+        </div>
+        <div class="fld full">
+          <label for="date">Ngày dự kiến</label>
+          <input id="date" name="date" type="date">
+        </div>
+        <div class="fld full">
+          <label for="msg">Nội dung</label>
+          <textarea id="msg" name="msg" rows="3" placeholder="Ngân sách, món yêu thích, yêu cầu trang trí..."></textarea>
+        </div>
+        <div class="full">
+          <button class="btn">Gửi yêu cầu tư vấn</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <div id="ftr"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
